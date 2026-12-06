@@ -1,459 +1,241 @@
-<div class="job-page">
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work From Home Handwriting Job</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
 
 <style>
-.job-page {
-  background:#001500;
-  color:#eaffea;
-  font-family:Arial,sans-serif;
-  padding:20px 15px 35px;
-  border:1px solid #064c12;
-  border-radius:25px;
-  overflow:hidden;
-  position:relative;
-  text-align:center;
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
 }
 
-.job-page * {
-  box-sizing:border-box;
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#0b6eb8,#18c13d);
 }
 
-.job-page:before {
-  content:"";
-  position:absolute;
-  inset:0;
-  pointer-events:none;
-  background:repeating-linear-gradient(
-    48deg,
-    transparent 0px,
-    transparent 150px,
-    rgba(0,255,0,.65) 152px,
-    transparent 156px,
-    transparent 280px,
-    rgba(255,190,0,.8) 282px,
-    transparent 286px,
-    transparent 400px,
-    rgba(255,255,255,.55) 402px,
-    transparent 406px
-  );
-  opacity:.65;
+/* Main Container */
+
+.sio-main-container{
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:20px;
 }
 
-.job-content {
-  position:relative;
-  z-index:1;
+/* Card */
+
+.sio-landing-wrap{
+max-width:520px;
+width:100%;
+text-align:center;
+background:#fff;
+padding:30px 25px;
+border-radius:18px;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
 }
 
-.trust {
-  display:inline-block;
-  background:#00d500;
-  color:#001900;
-  padding:16px 28px;
-  border-radius:40px;
-  font-size:19px;
-  font-weight:bold;
-  margin:15px auto 20px;
+/* Pulse Animation */
+
+@keyframes pulse-blue{
+0%{box-shadow:0 0 0 0 rgba(11,110,184,.7)}
+70%{box-shadow:0 0 0 18px rgba(11,110,184,0)}
+100%{box-shadow:0 0 0 0 rgba(11,110,184,0)}
 }
 
-.seal {
-  width:190px;
-  height:190px;
-  margin:0 auto 25px;
-  border:9px solid #7dff00;
-  border-radius:50%;
-  background:#f5eac7;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  box-shadow:0 0 15px #00ff00;
+/* Button */
+
+.sio-btn{
+display:block;
+width:100%;
+background:linear-gradient(45deg,#0b6eb8,#0a8be0);
+color:#fff;
+padding:16px;
+font-size:16px;
+font-weight:700;
+border-radius:50px;
+text-decoration:none;
+margin:15px 0;
+transition:.3s;
+animation:pulse-blue 2s infinite;
 }
 
-.seal-inner {
-  width:155px;
-  height:155px;
-  border:5px double #174b71;
-  border-radius:50%;
-  color:#174b71;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  align-items:center;
-  font-weight:bold;
-  font-size:15px;
-  line-height:1.5;
+.sio-btn:hover{
+transform:scale(1.05);
+background:linear-gradient(45deg,#095c9d,#0b6eb8);
 }
 
-.seal-inner strong {
-  font-size:27px;
+/* Profile */
+
+.sio-profile{
+margin:20px 0;
 }
 
-.main-heading {
-  color:#00ed00;
-  font-size:38px;
-  font-weight:bold;
-  margin:20px 0 10px;
+.sio-avatar{
+width:110px;
+height:110px;
+margin:auto;
+border-radius:50%;
+overflow:hidden;
+border:4px solid #fff;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
 }
 
-.sub-heading {
-  color:#9cff36;
-  font-size:22px;
-  font-weight:bold;
+.sio-avatar img{
+width:100%;
+height:100%;
+object-fit:cover;
 }
 
-.description {
-  color:#a7bba7;
-  font-size:21px;
-  margin:25px 0 30px;
-  line-height:1.5;
+.sio-headline{
+margin-top:12px;
+font-size:24px;
+font-weight:800;
+color:#18c13d;
 }
 
-/* LARGE TELEGRAM BUTTON */
+/* Features */
 
-.telegram-btn {
-  display:flex;
-  width:100%;
-  min-height:88px;
-  align-items:center;
-  justify-content:center;
-  gap:16px;
-  background:#00d500;
-  color:#001500 !important;
-  border:2px solid #71ff42;
-  border-radius:32px;
-  font-size:27px;
-  font-weight:bold;
-  text-decoration:none !important;
-  padding:20px 10px;
-  margin:25px auto 45px;
-  box-shadow:0 0 15px rgba(0,255,0,.25);
-  transition:.2s;
+.sio-features{
+margin-top:10px;
 }
 
-.telegram-btn:hover {
-  background:#37ff00;
-  transform:scale(1.01);
+.sio-feature{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:10px;
+margin:8px 0;
 }
 
-.telegram-btn span {
-  font-size:32px;
+.sio-feature p{
+font-weight:600;
+color:#333;
 }
 
-.section-title {
-  font-size:32px;
-  color:white;
-  margin:0 0 12px;
+.sio-tick{
+width:24px;
+height:24px;
+border-radius:50%;
+background:#eaf7ea;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:800;
+color:#18c13d;
+font-size:14px;
 }
 
-.section-subtitle {
-  font-size:20px;
-  color:#9aaf9a;
-  margin-bottom:25px;
+/* Highlight */
+
+.sio-highlight{
+margin:18px 0;
+padding:10px;
+background:#f1f8ff;
+border-radius:10px;
+font-weight:700;
+color:#0b6eb8;
 }
 
-.project-card {
-  background:rgba(0,25,0,.80);
-  border:1px solid rgba(0,255,55,.28);
-  border-radius:27px;
-  padding:25px 22px;
-  margin:17px 0;
-  text-align:left;
+/* Disclaimer */
+
+.sio-disclaimer{
+margin-top:20px;
+font-size:11px;
+color:#777;
+line-height:1.4;
 }
 
-.project-top {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:8px;
+/* Mobile */
+
+@media(max-width:480px){
+
+.sio-btn{
+font-size:14px;
+padding:14px;
 }
 
-.project-name {
-  font-size:27px;
-  font-weight:bold;
-  color:white;
+.sio-headline{
+font-size:21px;
 }
 
-.limit {
-  color:#8dff39;
-  background:#003b08;
-  border:1px solid #075c13;
-  padding:12px 14px;
-  border-radius:14px;
-  font-size:16px;
-  font-weight:bold;
-  white-space:nowrap;
+.sio-feature p{
+font-size:13px;
 }
 
-.page-label {
-  color:#a3b6a3;
-  font-size:20px;
-  margin-top:20px;
 }
 
-.pages {
-  font-size:22px;
-  color:white;
-  margin-top:8px;
-  line-height:1.5;
-}
-
-.pages span {
-  color:#91a891;
-}
-
-.reward {
-  border-top:1px solid #16421b;
-  margin-top:20px;
-  padding-top:18px;
-}
-
-.reward-label {
-  color:#a1b6a1;
-  font-size:17px;
-}
-
-.reward-price {
-  color:#8dff31;
-  font-size:31px;
-  font-weight:bold;
-  margin-top:12px;
-}
-
-.feature {
-  display:flex;
-  align-items:center;
-  text-align:left;
-  gap:20px;
-  background:rgba(0,25,0,.8);
-  border:1px solid #07521a;
-  border-radius:28px;
-  padding:18px;
-  margin:15px 0;
-}
-
-.feature-icon {
-  min-width:78px;
-  height:78px;
-  border-radius:22px;
-  background:#00d500;
-  color:#001500;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  font-size:36px;
-}
-
-.feature-title {
-  color:white;
-  font-size:23px;
-  font-weight:bold;
-}
-
-.feature-text {
-  color:#a0b5a0;
-  font-size:19px;
-  margin-top:8px;
-  line-height:1.4;
-}
-
-.limited {
-  color:#ffcc00;
-  font-size:25px;
-  font-weight:bold;
-  margin:30px 0 5px;
-}
-
-.freshers {
-  display:inline-block;
-  border:1px solid #075b1a;
-  border-radius:30px;
-  padding:15px 20px;
-  color:#b6c6b6;
-  font-size:18px;
-  margin:0 auto 25px;
-}
-
-.footer {
-  color:#ffcc00;
-  font-size:19px;
-  margin-top:15px;
-}
-
-@media(max-width:480px) {
-  .main-heading {font-size:29px;}
-  .sub-heading {font-size:19px;}
-  .telegram-btn {
-    min-height:85px;
-    font-size:23px;
-    border-radius:28px;
-    gap:10px;
-  }
-  .telegram-btn span {font-size:27px;}
-  .project-name {font-size:23px;}
-  .limit {font-size:13px;padding:10px;}
-  .feature-icon {min-width:65px;height:65px;}
-  .feature-title {font-size:20px;}
-  .feature-text {font-size:17px;}
-}
 </style>
 
+</head>
+
+<body>
+
+<div class="sio-main-container">
+
+<div class="sio-landing-wrap">
+
+<a class="sio-btn" href="https://t.me/+UE4BQEue0_MyNjg1" target="_blank">
+JOIN TELEGRAM CHANNEL 🚀
+</a>
+
+<div class="sio-profile">
+
+<div class="sio-avatar">
+<img src="https://i.ibb.co/wZMV9PZk/k-AVITA-i-MAGE.jpg">
+</div>
+
+<div class="sio-headline">
+KAVITA HOME WORK JOBS PUBLICATION
+</div>
+
+</div>
+
+<div class="sio-features">
+
+<div class="sio-feature">
+<div class="sio-tick">✓</div>
+<p>Simple Writing Work – No Experience Needed</p>
+</div>
+
+<div class="sio-feature">
+<div class="sio-tick">✓</div>
+<p>Earn ₹15,000 – ₹30,000 Per Month</p>
+</div>
+
+<div class="sio-feature">
+<div class="sio-tick">✓</div>
+<p>Work From Home • Flexible Timing</p>
+</div>
+
+<div class="sio-highlight">
+Limited Seats Available – Apply Today! 🚀
+</div>
+
+</div>
+
+<a class="sio-btn" href="https://t.me/+UE4BQEue0_MyNjg1" target="_blank">
+JOIN TELEGRAM CHANNEL 🚀
+</a>
+
+<div class="sio-disclaimer">
+<b style="color:#0a7a3a">Note:</b> This is project-based work. 
+Earnings depend on performance and submission quality.
   
-  <div class="seal">
-  <img src="https://i.ibb.co/cSNsryW9/writing-dp.jpg" alt="Work From Home Job">
-</div>
-  WRITING SERVICE
-    <strong>✍</strong>
-    INDIA
-    <small>ASSIGNMENT WORK</small>
-  </div>
+</div> Powered By Ankul Ad Agency
+
 </div>
 
-<h1 class="main-heading">
-FREELANCER WRITING PART TIME... ✍️
-</h1>
-
-<div class="sub-heading">
-HANDWRITING ASSIGNMENT WORK
 </div>
 
-<div class="description">
-No Investment · Simple Work · Weekly Payment
-</div>
+</body>
 
-<a href="https://t.me/+VjOqCX2YTPs5N2U9"
-class="telegram-btn">
-<span>➤</span>
-JOIN FREE TELEGRAM
-<span>➤</span>
-</a>
-
-<h2 class="section-title">Available Projects</h2>
-<div class="section-subtitle">
-Full-time and part-time work
-</div>
-
-<div class="project-card">
-  <div class="project-top">
-    <div class="project-name">Project 1</div>
-    <div class="limit">7 DAYS LIMIT</div>
-  </div>
-  <div class="page-label">Page requirement</div>
-  <div class="pages">
-    50 pages <span>(Front + Back = 100)</span>
-  </div>
-  <div class="reward">
-    <div class="reward-label">REWARD PAYOUT</div>
-    <div class="reward-price">₹13,500</div>
-  </div>
-</div>
-
-<div class="project-card">
-  <div class="project-top">
-    <div class="project-name">Project 2</div>
-    <div class="limit">10 DAYS LIMIT</div>
-  </div>
-  <div class="page-label">Page requirement</div>
-  <div class="pages">
-    90 pages <span>(Front + Back = 180)</span>
-  </div>
-  <div class="reward">
-    <div class="reward-label">REWARD PAYOUT</div>
-    <div class="reward-price">₹19,000</div>
-  </div>
-</div>
-
-<div class="project-card">
-  <div class="project-top">
-    <div class="project-name">Project 3</div>
-    <div class="limit">15 DAYS LIMIT</div>
-  </div>
-  <div class="page-label">Page requirement</div>
-  <div class="pages">
-    120 pages <span>(Front + Back = 240)</span>
-  </div>
-  <div class="reward">
-    <div class="reward-label">REWARD PAYOUT</div>
-    <div class="reward-price">₹22,000</div>
-  </div>
-</div>
-
-<div class="project-card">
-  <div class="project-top">
-    <div class="project-name">Project 4</div>
-    <div class="limit">26 DAYS LIMIT</div>
-  </div>
-  <div class="page-label">Page requirement</div>
-  <div class="pages">
-    190 pages <span>(Front + Back = 380)</span>
-  </div>
-  <div class="reward">
-    <div class="reward-label">REWARD PAYOUT</div>
-    <div class="reward-price">₹28,000</div>
-  </div>
-</div>
-
-<div class="feature">
-  <div class="feature-icon">♢</div>
-  <div>
-    <div class="feature-title">Job Support</div>
-    <div class="feature-text">
-      Project details and payment terms available.
-    </div>
-  </div>
-</div>
-
-<div class="feature">
-  <div class="feature-icon">♙</div>
-  <div>
-    <div class="feature-title">Flexible Work</div>
-    <div class="feature-text">
-      Part time and full time available.
-    </div>
-  </div>
-</div>
-
-<div class="feature">
-  <div class="feature-icon">₹</div>
-  <div>
-    <div class="feature-title">Monthly Earning</div>
-    <div class="feature-text">
-      Earnings depend on completed work and project terms.
-    </div>
-  </div>
-</div>
-
-<div class="limited">
-⚡ Limited Seats Available 🚀
-</div>
-
-<a href="https://t.me/+VjOqCX2YTPs5N2U9"
-class="telegram-btn">
-<span>➤</span>
-JOIN FREE TELEGRAM
-<span>➤</span>
-</a>
-
-<div class="freshers">
-✔ Freshers & Students Can Apply ✔
-</div>
-
-<div class="footer">
-Powered By Ankul Ad Agency
-</div>
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1429565066041051');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1429565066041051&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-</div>
-</div>
+</html>
