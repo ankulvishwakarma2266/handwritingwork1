@@ -1,257 +1,203 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Work From Home Handwriting Job</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<title>Kavita Home Work Jobs</title>
 
 <style>
-
-*{
-box-sizing:border-box;
-margin:0;
-padding:0;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-font-family:'Poppins',sans-serif;
-background:linear-gradient(135deg,#0b6eb8,#18c13d);
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #087eb8, #00b95c);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 12px;
 }
 
-/* Main Container */
-
-.sio-main-container{
-display:flex;
-justify-content:center;
-align-items:center;
-min-height:100vh;
-padding:20px;
+.main-card {
+    background: #fff;
+    width: 100%;
+    max-width: 750px;
+    padding: 55px 38px;
+    border-radius: 28px;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.25);
 }
 
-/* Card */
-
-.sio-landing-wrap{
-max-width:520px;
-width:100%;
-text-align:center;
-background:#fff;
-padding:30px 25px;
-border-radius:18px;
-box-shadow:0 10px 30px rgba(0,0,0,.15);
+.telegram-btn {
+    display: block;
+    width: 100%;
+    background: #087fc5;
+    color: white;
+    text-decoration: none;
+    padding: 28px 15px;
+    border-radius: 60px;
+    font-size: 27px;
+    font-weight: bold;
+    margin: 25px auto 35px;
+    box-shadow: 0 6px 15px rgba(0,100,200,0.25);
 }
 
-/* Pulse Animation */
-
-@keyframes pulse-blue{
-0%{box-shadow:0 0 0 0 rgba(11,110,184,.7)}
-70%{box-shadow:0 0 0 18px rgba(11,110,184,0)}
-100%{box-shadow:0 0 0 0 rgba(11,110,184,0)}
+.profile {
+    width: 165px;
+    height: 165px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 7px solid #eaf5ff;
+    margin: 0 auto 20px;
+    display: block;
 }
 
-/* Button */
-
-.sio-btn{
-display:block;
-width:100%;
-background:linear-gradient(45deg,#0b6eb8,#0a8be0);
-color:#fff;
-padding:16px;
-font-size:16px;
-font-weight:700;
-border-radius:50px;
-text-decoration:none;
-margin:15px 0;
-transition:.3s;
-animation:pulse-blue 2s infinite;
+.heading {
+    color: #20ad4d;
+    font-size: 38px;
+    line-height: 1.4;
+    font-weight: 800;
+    margin-bottom: 35px;
 }
 
-.sio-btn:hover{
-transform:scale(1.05);
-background:linear-gradient(45deg,#095c9d,#0b6eb8);
+.details {
+    text-align: left;
+    display: inline-block;
+    margin-bottom: 35px;
+    width: 100%;
 }
 
-/* Profile */
-
-.sio-profile{
-margin:20px 0;
+.details p {
+    font-size: 23px;
+    font-weight: 600;
+    color: #333;
+    line-height: 1.9;
+    margin-bottom: 10px;
 }
 
-.sio-avatar{
-width:110px;
-height:110px;
-margin:auto;
-border-radius:50%;
-overflow:hidden;
-border:4px solid #fff;
-box-shadow:0 5px 15px rgba(0,0,0,.2);
+.check {
+    color: #20ad4d;
+    margin-right: 12px;
+    font-weight: bold;
 }
 
-.sio-avatar img{
-width:100%;
-height:100%;
-object-fit:cover;
+.limited {
+    background: #eff8ff;
+    color: #0874ad;
+    padding: 25px 15px;
+    border-radius: 15px;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 32px;
 }
 
-.sio-headline{
-margin-top:12px;
-font-size:24px;
-font-weight:800;
-color:#18c13d;
+.note {
+    color: #777;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-top: 28px;
 }
 
-/* Features */
-
-.sio-features{
-margin-top:10px;
+.note strong {
+    color: #159b50;
 }
 
-.sio-feature{
-display:flex;
-justify-content:center;
-align-items:center;
-gap:10px;
-margin:8px 0;
+.powered {
+    font-size: 23px;
+    font-weight: bold;
+    color: #222;
+    margin-top: 20px;
 }
 
-.sio-feature p{
-font-weight:600;
-color:#333;
+@media(max-width:480px) {
+    .main-card {
+        padding: 35px 20px;
+        border-radius: 22px;
+    }
+
+    .telegram-btn {
+        font-size: 22px;
+        padding: 23px 10px;
+    }
+
+    .profile {
+        width: 140px;
+        height: 140px;
+    }
+
+    .heading {
+        font-size: 30px;
+    }
+
+    .details p {
+        font-size: 19px;
+        line-height: 1.7;
+    }
+
+    .limited {
+        font-size: 20px;
+        padding: 22px 12px;
+    }
+
+    .note {
+        font-size: 15px;
+    }
+
+    .powered {
+        font-size: 20px;
+    }
 }
-
-.sio-tick{
-width:24px;
-height:24px;
-border-radius:50%;
-background:#eaf7ea;
-display:flex;
-align-items:center;
-justify-content:center;
-font-weight:800;
-color:#18c13d;
-font-size:14px;
-}
-
-/* Highlight */
-
-.sio-highlight{
-margin:18px 0;
-padding:10px;
-background:#f1f8ff;
-border-radius:10px;
-font-weight:700;
-color:#0b6eb8;
-}
-
-/* Disclaimer */
-
-.sio-disclaimer{
-margin-top:20px;
-font-size:11px;
-color:#777;
-line-height:1.4;
-}
-
-/* Mobile */
-
-@media(max-width:480px){
-
-.sio-btn{
-font-size:14px;
-padding:14px;
-}
-
-.sio-headline{
-font-size:21px;
-}
-
-.sio-feature p{
-font-size:13px;
-}
-
-}
-
 </style>
-
 </head>
 
 <body>
 
-<div class="sio-main-container">
+<div class="main-card">
 
-<div class="sio-landing-wrap">
+   <img class="profile"
+src="https://i.ibb.co/k2YjYVkW/DP-WRITING.jpg""
+alt="Profile">
+   
+    
+    <h1 class="heading">
+         HOME WORK<br>JOBS
+        
+    </h1>
+    <!-- TOP TELEGRAM BUTTON - CENTER -->
+    <a href="https://t.me/+si5NvynvgJlmNTY9"
+       class="telegram-btn">
+       JOIN TELEGRAM CHANNEL 🚀
+    </a>
+    <div class="details">
+        <p><span class="check">✔</span> Simple Writing Work – No Experience Needed</p>
+        <p><span class="check">✔</span> Earn ₹15,000 – ₹30,000 Per Month</p>
+        <p><span class="check">✔</span> Work From Home • Flexible Timing</p>
+    </div>
 
-<a class="sio-btn" href="https://t.me/+si5NvynvgJlmNTY9" target="_blank">
-JOIN TELEGRAM CHANNEL 🚀
-</a>
+    <div class="limited">
+        Limited Seats Available – Apply Today! 🚀
+    </div>
 
-<div class="sio-profile">
+    <a href="https://t.me/+si5NvynvgJlmNTY9"
+       class="telegram-btn">
+       JOIN TELEGRAM CHANNEL 🚀
+    </a>
 
-<div class="sio-avatar">
-<img src="https://i.ibb.co/wZMV9PZk/k-AVITA-i-MAGE.jpg">
-</div>
+    <p class="note">
+        <strong>Note:</strong> This is project-based work.
+        Earnings depend on performance and submission quality.
+    </p>
 
-<div class="sio-headline">
-KAVITA HOME WORK JOBS PUBLICATION
-</div>
-
-</div>
-
-<div class="sio-features">
-
-<div class="sio-feature">
-<div class="sio-tick">✓</div>
-<p>Simple Writing Work – No Experience Needed</p>
-</div>
-
-<div class="sio-feature">
-<div class="sio-tick">✓</div>
-<p>Earn ₹15,000 – ₹30,000 Per Month</p>
-</div>
-
-<div class="sio-feature">
-<div class="sio-tick">✓</div>
-<p>Work From Home • Flexible Timing</p>
-</div>
-
-<div class="sio-highlight">
-Limited Seats Available – Apply Today! 🚀
-</div>
-
-</div>
-
-<a class="sio-btn" href="https://t.me/+si5NvynvgJlmNTY9" target="_blank">
-JOIN TELEGRAM CHANNEL 🚀
-</a>
-
-<div class="sio-disclaimer">
-<b style="color:#0a7a3a">Note:</b> This is project-based work. 
-Earnings depend on performance and submission quality.
-  
-</div> Powered By Ankul Ad Agency
-
-</div>
+    <p class="powered">
+        Powered By Ankul Ad Agency
+    </p>
 
 </div>
 
 </body>
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '886782657829009');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=886782657829009&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+
 </html>
